@@ -1,0 +1,16 @@
+Storage:
+  host: 127.0.0.1
+  port: 9000
+  secure: false
+  model_bucket: 'models'
+  model_path: 'glyph_detector'
+  access_key: minio-user
+  secret: password
+
+
+Server:
+  host: 0.0.0.0
+  port: 9090
+  num_of_workers: 1
+  api_version: v1
+  log_level: debug

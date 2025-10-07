@@ -1,0 +1,8 @@
+temp
+__pycache__
+sample_pdfs
+test.py
+.venv
+.python-version
+resources/glyph_classifier_vit
+resources/sample_pdfs/

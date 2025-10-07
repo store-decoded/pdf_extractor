@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:    
+  extractor_api:
+    image: hubdocker.bmbzr.ir/superpdf/extract:5.0
+    deploy:
+      replicas: 2
+    # volumes:
+    #   - extractor_api_volume:/home/data
+    environment:
+      MODEL_VERSION: v2
+      MODEL_ARCH: vit
+      FORCE_RENEW: False
+      INSTANCE: v1
+
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "100m"
+        max-file: "5"

@@ -1,0 +1,17 @@
+transformers
+torch
+minio
+PyMuPDF
+fastapi
+fonttools
+numpy
+scipy
+svgpathtools
+svgwrite
+Wand
+Pillow
+pdfminer.six[image]
+pandas
+openpyxl
+requests
+colorlog
