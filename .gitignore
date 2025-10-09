@@ -41,7 +41,6 @@ MANIFEST
 # Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
-resources/logs/*
 resources/sample_pdfs/*
 # Unit test / coverage reports
 htmlcov/
