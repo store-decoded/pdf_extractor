@@ -13,6 +13,11 @@ def get_model(connection_info:Storage=None):
     model_arch = os.getenv("MODEL_ARCH","vit")
     renewal = os.getenv("FORCE_RENEW","false")
     model_dir = f"glyph_classifier_{model_arch}/{model_version}"
+    file_path = os.path.join(f"{base_path}/{model_dir}",'config.json')
+    if os.path.exists(file_path):
+        with open(file_path) as conf:
+            model_cfg = json.load(conf)
+            return f"{base_path}/{model_dir}",model_cfg
     os.makedirs(f"{base_path}/{model_dir}",exist_ok=True)
     model_cfg = {}
     client = Minio(

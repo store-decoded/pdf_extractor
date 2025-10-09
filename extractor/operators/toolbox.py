@@ -239,15 +239,16 @@ def extract_font_glyph_details(font: TTFont, font_name: str) -> Union[Dict, None
         except:
             logger.error(f"No cmap has been found for font {font_name}")
             return {},False
-        reversed_cmap = {v: k for k, v in cmap.items()}
-
-        reversed_glyph_order = {x: i for i, x in enumerate(font.getGlyphOrder())}
-
-        cmap_unicde_mapping = {
-            f"{reversed_glyph_order[glyph_name]:#06x}".replace("0x", ""): unicode
-            for unicode, glyph_name in cmap.items()
-        }
-
+        try:
+            reversed_cmap = {v: k for k, v in cmap.items()}
+            reversed_glyph_order = {x: i for i, x in enumerate(font.getGlyphOrder())}
+            cmap_unicde_mapping = {
+                f"{reversed_glyph_order[glyph_name]:#06x}".replace("0x", ""): unicode
+                for unicode, glyph_name in cmap.items()
+            }
+        except:
+            logger.error(f"No glyph dataset accessible from font file {font_name}")
+            return {},False
         unmapped_glyphs = list(
             filter(
                 lambda glyph_name: (

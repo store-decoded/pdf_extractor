@@ -54,6 +54,7 @@ def repair_pdf(document: fitz.Document,resolver:ViTForImageClassification) -> Un
                 font=doc_page_font_content, font_name=font_name
             )
             if not success:
+                logger.error('Failed to access font content (skipping...)')
                 continue
             glyph_set = doc_page_font_content.getGlyphSet()
         except Exception as fail:
