@@ -12,8 +12,9 @@ WORKDIR /codebase
 RUN uv venv --python 3.12
 ENV PATH="/codebase/.venv/bin:$PATH"
 ENV VIRTUAL_ENV="/codebase/.venv"
-ENV HTTPS_PROXY='http://10.20.151.194:8080'
-ENV HTTP_PROXY='http://10.20.151.194:8080'
+# uncomment if required proxy
+# ENV HTTPS_PROXY='http://10.20.151.194:8080' 
+# ENV HTTP_PROXY='http://10.20.151.194:8080'
 RUN apt-get install -y \
     make \
     gcc \
