@@ -1,9 +1,9 @@
 [project]
 name = "extractor"
 version = "0.1.0"
-description = "superPdf Extractor api"
+description = "Decoded part2  -Extractor api-"
 authors = [
-    { name = "Ali Hashempourian", email = "a.hashempourian@bimebazar.com" }
+    { name = "Decoded", email = "hashempourian.a@gmail.com" }
 ]
 readme = "README.md"
 requires-python = ">=3.12"
