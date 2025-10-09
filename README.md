@@ -53,18 +53,17 @@ in case you model is YOLO there is no need to define anything but the path conta
 Installation 
 
     Clone the repository: 
-    bash
-
+```bash
 git clone git@github.com:store-decoded/pdf_extractor.git
 cd pdf_extractor
- 
+```
  
 
 Create a virtual environment: 
-bash```
+```bash
 uv venv
 source .venv/bin/activate  # On Windows use `venv\Scripts\activate`
- ```
+```
  
 
 Install the required packages: 
