@@ -9,6 +9,26 @@ Features
     Return the extracted text blocks as a list of dictionaries containing the normalized text content.
      
 
+
+##TODO
+make sure you have a loadable model available on the path shown below:
+model_arch = os.getenv("MODEL_ARCH","vit") 
+model_version = os.getenv("MODEL_VERSION","v2") 
+renewal = os.getenv("FORCE_RENEW","false")
+model_dir = f"./resources/glyph_classifier_{model_arch}/{model_version}"
+with default values of env it would be:
+```bash
+./resources/glyph_classifier_vit/v2/{all_model_related_files}
+```
+if your model is VIT make sure config.json exist in:
+
+```bash
+./resources/glyph_classifier_vit/v2/config.json" path to load
+```
+in case you model is YOLO there is no need to define anything but the path containing your weights of best.pt and last.pt files
+```bash
+./resources/glyph_classifier_yolo/v2/{your_pth_files}.pt" path to load
+```
 ## Requirements 
 
 - colorlog>=6.9.0
