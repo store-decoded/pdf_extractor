@@ -2,7 +2,7 @@ version: '3.8'
 
 services:    
   extractor_api:
-    image: hubdocker.bmbzr.ir/superpdf/extract:5.0
+    image: superpdf/extract:5.0
     deploy:
       replicas: 2
     # volumes:
